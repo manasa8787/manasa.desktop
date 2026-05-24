@@ -1,2 +1,0 @@
-# manasa.desktop
-desktop
